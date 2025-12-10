@@ -1,0 +1,25 @@
+ th, td{
+    border: 1px solid;
+    
+    /* border-collapse: collapse; */
+}
+table{
+     border-radius: 10px 10px 10px 10px;
+     width: 100%;
+}
+td, th{
+    width: 18% ;
+}
+.class{
+    border-radius: 10px 0px 0px 0px;
+}
+.result{
+     border-radius: 0px 10px 0px 0px;
+
+}
+.th{
+     border-radius: 0px 0px 0px 10px;
+}
+.B{
+     border-radius: 0px 0px 10px 0px;
+}
